@@ -1,0 +1,180 @@
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 45px 30px;
+}
+
+.project-header {
+  margin-bottom: 35px;
+}
+
+.welcome-text {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.project-header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: #1e293b;
+}
+
+.project-name {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.summary-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.summary-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.card-label {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.summary-card h2 {
+  color: #2563eb;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.completed-card h2 {
+  color: #16a34a;
+}
+
+.card-description {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.task-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.task-section h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.task-section p {
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  .summary-section {
+    grid-template-columns: 1fr;
+  }
+
+  .app {
+    padding: 25px 16px;
+  }
+}
+
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 45px 30px;
+}
+
+.project-header {
+  margin-bottom: 35px;
+}
+
+.welcome-text {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.project-header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: #1e293b;
+}
+
+.project-name {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.summary-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.summary-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.summary-card h3 {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.summary-card h2 {
+  color: #2563eb;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.completed-card h2 {
+  color: #16a34a;
+}
+
+.summary-card p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.task-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.task-section h2 {
+  margin-bottom: 10px;
+}
+
+.task-section p {
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  .summary-section {
+    grid-template-columns: 1fr;
+  }
+
+  .app {
+    padding: 25px 16px;
+  }
+}
