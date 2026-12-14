@@ -101,7 +101,7 @@
 }
 
 .welcome-text {
-  color: #2563eb;
+  color: #234fad;
   font-size: 12px;
   font-weight: bold;
   letter-spacing: 2px;
@@ -135,13 +135,13 @@
 
 .summary-card h3 {
   color: #64748b;
-  font-size: 15px;
+  font-size: 18px;
   margin-bottom: 15px;
 }
 
 .summary-card h2 {
   color: #2563eb;
-  font-size: 36px;
+  font-size: 40px;
   margin-bottom: 10px;
 }
 
@@ -150,7 +150,7 @@
 }
 
 .summary-card p {
-  color: #94a3b8;
+  color: #8098b9;
   font-size: 13px;
 }
 
@@ -158,7 +158,7 @@
   background: white;
   padding: 25px;
   border-radius: 12px;
-  border: 1px solid #e2e8f0;
+  border: 1px solid #54739b;
 }
 
 .task-section h2 {
@@ -166,7 +166,7 @@
 }
 
 .task-section p {
-  color: #64748b;
+  color: #2f6bbe;
 }
 
 @media (max-width: 600px) {
@@ -177,4 +177,70 @@
   .app {
     padding: 25px 16px;
   }
+}
+
+/* Restore original full-width layout */
+
+#root {
+  width: 100%;
+  padding: 15px;
+}
+
+.app-container {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.stat-card {
+  width: 100%;
+  min-width: 0;
+}
+
+.task-section {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* MALEBO - ADD TASK BUTTON */
+
+.add-task-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+.add-task-form input {
+  padding: 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.add-task-form button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-task-form button:hover {
+  background-color: #1d4ed8;
 }

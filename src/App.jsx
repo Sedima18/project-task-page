@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import "./App.css";
+import AddTask from "./components/AddTask";
 
 function App() {
 
@@ -52,6 +53,7 @@ function App() {
       <main className="task-section">
         <h2>Project Task List</h2>
         <p>Manage your project tasks below.</p>
+        <AddTask setTasks={setTasks} />
       </main>
 
     </div>
