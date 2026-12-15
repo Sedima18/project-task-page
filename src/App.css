@@ -243,6 +243,7 @@
 
 .add-task-form button:hover {
   background-color: #1d4ed8;
+<<<<<<< HEAD
 }/* Omphile - TaskList colours to match Add Task */
 .task-list {
   background: white;
@@ -272,3 +273,32 @@
 .task-item button:hover {
   background: #1d4ed8;
 }
+=======
+}
+
+/* Katlego's Task Filters */
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.filter-buttons button {
+  background-color: #ffffff;
+  color: #1e3a8a;
+  border: 1px solid #bfdbfe;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.filter-buttons button:hover {
+  background-color: #dbeafe;
+}
+
+.filter-buttons button.active-filter {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+>>>>>>> f8a1c3b (Add TaskFilters component)

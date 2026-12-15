@@ -29,7 +29,7 @@ function TaskList({ tasks, setTasks }) {
               Mark as done
             </button>
           ) : (
-            <span> ✓ Done</span>
+            <span className="done-label">✓ Done</span>
           )}
         </div>
       ))}

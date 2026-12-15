@@ -1,8 +1,8 @@
-
 import { useState } from "react";
 import "./App.css";
 import AddTask from "./components/AddTask";
 import TaskList from "./components/TaskList";
+import TaskFilters from "./components/TaskFilters";
 function App() {
 
   // Shared task list for the entire team
@@ -68,21 +68,7 @@ const filteredTasks = tasks.filter((task) => {
   <AddTask setTasks={setTasks} />
 
   {/* Task Filters */}
-  <div className="filter-buttons">
-
-    <button onClick={() => setFilter("All")}>
-      All
-    </button>
-
-    <button onClick={() => setFilter("To Do")}>
-      To Do
-    </button>
-
-    <button onClick={() => setFilter("Done")}>
-      Done
-    </button>
-
-  </div>
+ <TaskFilters filter={filter} setFilter={setFilter} />
 
   {/* Display Filtered Tasks */}
   <TaskList
