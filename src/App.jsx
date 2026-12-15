@@ -2,12 +2,13 @@
 import { useState } from "react";
 import "./App.css";
 import AddTask from "./components/AddTask";
-
+import TaskList from "./components/TaskList";
 function App() {
 
   // Shared task list for the entire team
   const [tasks, setTasks] = useState([]);
-
+// Task filter for Katlego
+const [filter, setFilter] = useState("All");
   // Calculate total tasks
   const totalTasks = tasks.length;
 
@@ -15,7 +16,18 @@ function App() {
   const completedTasks = tasks.filter(
     (task) => task.status === "Done"
   ).length;
+// Filter tasks
+const filteredTasks = tasks.filter((task) => {
+  if (filter === "To Do") {
+    return task.status === "To Do";
+  }
 
+  if (filter === "Done") {
+    return task.status === "Done";
+  }
+
+  return true;
+});
   return (
     <div className="app">
 
@@ -50,11 +62,35 @@ function App() {
       </section>
 
       {/* Task Management Section */}
-      <main className="task-section">
-        <h2>Tasks</h2>
-        
-        <AddTask setTasks={setTasks} />
-      </main>
+     <main className="task-section">
+  <h2>Tasks</h2>
+
+  <AddTask setTasks={setTasks} />
+
+  {/* Task Filters */}
+  <div className="filter-buttons">
+
+    <button onClick={() => setFilter("All")}>
+      All
+    </button>
+
+    <button onClick={() => setFilter("To Do")}>
+      To Do
+    </button>
+
+    <button onClick={() => setFilter("Done")}>
+      Done
+    </button>
+
+  </div>
+
+  {/* Display Filtered Tasks */}
+  <TaskList
+    tasks={filteredTasks}
+    setTasks={setTasks}
+  />
+
+</main>
 
     </div>
   );
